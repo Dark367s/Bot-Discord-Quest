@@ -1,0 +1,23 @@
+{
+  "name": "bot-quest",
+  "version": "1.0.0",
+  "description": "A Discord bot for text-based adventure quests.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord-bot",
+    "quest",
+    "adventure",
+    "text-game",
+    "nodejs"
+  ],
+  "author": "AI Developer",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "sqlite3": "^5.1.7"
+  }
+}

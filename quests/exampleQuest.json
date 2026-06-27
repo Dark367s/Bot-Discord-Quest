@@ -1,0 +1,115 @@
+{
+  "id": "exampleQuest",
+  "name": "The Mysterious Forest",
+  "stages": {
+    "start": {
+      "description": "You stand at the edge of an old, dark forest. Tales say great treasures are hidden deep within, but also countless dangers. Where do you go?",
+      "choices": [
+        {
+          "text": "Enter the forest directly.",
+          "nextStage": "deepForest"
+        },
+        {
+          "text": "Look for an easier path around the forest.",
+          "nextStage": "forestEdge"
+        }
+      ]
+    },
+    "deepForest": {
+      "description": "You delve deeper into the forest. The trees are thick and light barely penetrates the canopy. Suddenly, you hear a rustling from the bushes.",
+      "choices": [
+        {
+          "text": "Investigate the sound.",
+          "nextStage": "bushInvestigation"
+        },
+        {
+          "text": "Ignore the sound and continue on your path.",
+          "nextStage": "continuePath"
+        }
+      ]
+    },
+    "bushInvestigation": {
+      "description": "You cautiously approach the bushes. A small, scared rabbit springs out and scurries away. You notice something glinting on the ground where it was hiding.",
+      "choices": [
+        {
+          "text": "Pick up the glinting object.",
+          "rewards": {
+            "items": ["Shiny Stone"]
+          },
+          "nextStage": "forestClearing"
+        },
+        {
+          "text": "Leave it and move on.",
+          "nextStage": "forestClearing"
+        }
+      ]
+    },
+    "continuePath": {
+      "description": "You decide to ignore the sound, but you feel a sense of unease. As you walk, you stumble upon a small, hidden clearing.",
+      "choices": [
+        {
+          "text": "Enter the clearing.",
+          "nextStage": "forestClearing"
+        }
+      ]
+    },
+    "forestEdge": {
+      "description": "You decide to follow the edge of the forest. The path is clearer, but it feels less adventurous. You eventually find a small, abandoned hut.",
+      "choices": [
+        {
+          "text": "Enter the hut.",
+          "nextStage": "abandonedHut"
+        },
+        {
+          "text": "Keep walking around the forest.",
+          "nextStage": "questEnd_safe"
+        }
+      ]
+    },
+    "forestClearing": {
+      "description": "You arrive in a small, sunlit clearing. In the center, there's an old, weathered stone with some ancient carvings.",
+      "choices": [
+        {
+          "text": "Try to decipher the carvings.",
+          "nextStage": "questEnd_carvings"
+        },
+        {
+          "text": "Rest for a moment and then leave the clearing.",
+          "nextStage": "questEnd_rest"
+        }
+      ]
+    },
+    "abandonedHut": {
+      "description": "Inside the hut, it's dusty and old. You find an old, rusted sword leaning against a wall.",
+      "choices": [
+        {
+          "text": "Take the rusted sword.",
+          "rewards": {
+            "items": ["Rusted Sword"]
+          },
+          "nextStage": "questEnd_hutFind"
+        },
+        {
+          "text": "Leave the sword and exit the hut.",
+          "nextStage": "questEnd_safe"
+        }
+      ]
+    },
+    "questEnd_carvings": {
+      "description": "You spend a long time trying to understand the carvings. While you don't fully decipher them, you feel a faint surge of mystical energy. You leave the forest feeling enlightened.",
+      "choices": []
+    },
+    "questEnd_rest": {
+      "description": "After a brief rest, you feel refreshed. You decide it's time to head back, satisfied with your exploration.",
+      "choices": []
+    },
+    "questEnd_safe": {
+      "description": "You safely make your way around the forest, avoiding its deeper mysteries but also its dangers. A peaceful journey.",
+      "choices": []
+    },
+    "questEnd_hutFind": {
+      "description": "With the rusted sword in hand, you decide you've had enough adventure for today and head back, wondering what secrets the sword might hold.",
+      "choices": []
+    }
+  }
+}
