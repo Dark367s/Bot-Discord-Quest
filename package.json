@@ -4,7 +4,11 @@
   "description": "A Discord bot for text-based adventure quests.",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "check": "for f in index.js events/*.js commands/*.js utils/*.js; do node --check \"$f\" || exit 1; done"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "keywords": [
     "discord-bot",
@@ -16,7 +20,7 @@
   "author": "AI Developer",
   "license": "MIT",
   "dependencies": {
-    "discord.js": "^14.15.3",
+    "discord.js": "^14.16.3",
     "dotenv": "^16.4.5",
     "sqlite3": "^5.1.7"
   }
